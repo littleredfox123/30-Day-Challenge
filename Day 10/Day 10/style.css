@@ -1,0 +1,52 @@
+body{
+    background-color: blanchedalmond;
+}
+h1,h2{
+    color: #0b2a6b;
+}
+h1{
+    text-align: center;
+}
+p{
+    font-size: medium;
+    font-weight: bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#card{
+    background-color: wheat;
+    text-align: center;
+}
+#card1{
+    background-color: #0b2a6b;
+    text-align: center;
+    width: auto;
+    padding: 20px;
+}
+a{
+    color: white;
+}
+#bio{
+    background-color: burlywood;
+}
+#home{
+    background-color: white;
+}
+#hardskills{
+    background-color: burlywood;
+}
+#Softskills{
+    background-color: burlywood;
+}
+#Goals{
+    background-color: burlywood;
+}
+#link{
+    background-color: bisque;
+}
+#links{
+    background-color: aquamarine;
+}
+footer{
+    background-color: darkblue;
+    color: white;
+}
