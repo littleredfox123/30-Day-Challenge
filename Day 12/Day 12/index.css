@@ -1,0 +1,56 @@
+body{
+    background-color: #f4f7fb;
+    font-family: "Poppins",sans-serif;
+    font-size: 1rem;
+    font-weight: bold;
+    line-height: 1.6;
+    text-align: justify;
+    text-transform: none;
+}
+header{
+    font-family: 'Courier New', Courier, monospace,sans-serif;
+}
+h1,h2{
+    color: #0b2a6b;
+}
+h1{
+    text-align: center;
+}
+#card{
+    background-color: wheat;
+    text-align: center;
+}
+#card1{
+    background-color: #0b2a6b;
+    text-align: center;
+    width: auto;
+    padding: 20px;
+}
+a{
+    color: white;
+}
+#bio{
+    background-color: burlywood;
+}
+#home{
+    background-color: white;
+}
+#hardskills{
+    background-color: burlywood;
+}
+#Softskills{
+    background-color:burlywood ;
+}
+#Goals{
+    background-color: burlywood;
+}
+#link{
+    background-color: bisque;
+}
+#links{
+    background-color: burlywood;
+}
+footer{
+    background-color: darkblue;
+    color: white;
+}
