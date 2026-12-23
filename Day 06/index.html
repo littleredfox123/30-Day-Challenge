@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anu</title>
+</head>
+<body>
+    <form action="" method="post"></form>
+    <fieldset>
+        <legend>Student Details</legend>
+        <p>
+           <label for="name">Enter your Full Name:</label>
+           <input type="text" name="name" id="name" required placeholder="John Doe">
+        </p>
+        <p>
+           <label for="email">Enter your Email:</label>
+           <input type="email" name="email" id="email" required placeholder="anu@example.com">
+        </p>
+        <p>
+           <label for="password">Enter your Password:</label>
+           <input type="password" name="password" id="password" required placeholder="*******" maxlength="6">
+        </p>
+        <p>
+           <label for="DOB">Date Of Birth:</label>
+           <input type="date" name="DOB" id="DOB" required placeholder="mm/dd/yyyy">
+        </p>
+        <p>
+            <label for="gender">Gender</label>
+            <input type="radio" name="gender" id="gender">Male
+            <input type="radio" name="gender" id="gender">Female
+        </p>
+        <p>
+            <label for="course">Select Course:</label>
+            <select name="course" id="course">
+                <option value="HTML">HTML</option>
+                <option value="CSS">CSS</option>
+                <option value="JavaScript">JavaScript</option>
+            </select>
+        </p>
+        <p>
+            <label for="interests">Select your Interests:</label> <br>
+            <input type="checkbox" name="interests" id="interests">Coding <br>
+            <input type="checkbox" name="interests" id="interests">Reading <br>
+            <input type="checkbox" name="interests" id="interests">Travelling <br>
+            <input type="checkbox" name="interests" id="interests">Swimming <br>
+            <input type="checkbox" name="interests" id="interests">None of the above
+        </p>
+        <p>
+            <label for="message">Drop your thoughts?</label>
+            <textarea name="message" id="message"></textarea>
+        </p>
+        <p>
+            <button>Submit</button>
+        </p>
+    </fieldset>
+</body>
+</html>
